@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    --font-body: 'DM Sans', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html,
+  body {
+    background-color: #11100e;
+    color: #f4f1ea;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom slim studio scrollbar for tablature timeline */
+.studio-scroll::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+.studio-scroll::-webkit-scrollbar-track {
+  background: #171512;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: #36312a;
+  border-radius: 4px;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb:hover {
+  background: #4e463b;
+}

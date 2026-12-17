@@ -1,0 +1,6 @@
+{
+  "name": "弦谱工坊 FretCraft",
+  "description": "上传吉他弹奏视频智能提取六线谱，并生成精准同步音频与指法的3D吉他弹奏视频。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
